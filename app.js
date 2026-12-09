@@ -1,5 +1,5 @@
 /* Takeshi Hub — vanilla SPA. Edite só o CFG. */
-const CFG={group:"https://chat.whatsapp.com/COLE-SEU-LINK-AQUI",data:"api/members.json",poll:30000};
+const CFG={group:"https://chat.whatsapp.com/Kj0Zczv3wbm9ooS9uL9Ldt
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const url=u=>{u=String(u||"").trim();return /^(https?:|mailto:|tel:)/i.test(u)?u:/^[\w-]+(\.[\w-]+)+/.test(u)?"https://"+u:"#"};
