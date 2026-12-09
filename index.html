@@ -1,82 +1,118 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-theme="red">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Takeshi Hub 💙 — O grupo observou, o bot anotou</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
-body{background:#070b16;color:#eef2ff}
-a{color:inherit;text-decoration:none}
-.top{position:sticky;top:0;z-index:10;background:rgba(7,11,22,.85);backdrop-filter:blur(12px);border-bottom:1px solid #1e2a4a}
-.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
-.logo{font-weight:900;font-size:20px;letter-spacing:-.5px}.logo span{color:#3b82f6}
-.links{display:flex;gap:18px;font-size:14px;color:#aab3cc}.links a:hover{color:#fff}
-.btn-green{background:#22c55e;color:#fff!important;padding:10px 16px;border-radius:999px;font-weight:800;font-size:13px}
-.hero{max-width:1100px;margin:auto;padding:60px 18px 30px;text-align:center}
-.badge{display:inline-block;background:#13203f;border:1px solid #2a3f74;padding:6px 12px;border-radius:999px;font-size:12px;color:#93c5fd}
-.hero h1{font-size:52px;line-height:1.05;margin:18px 0;letter-spacing:-2px}.hero h1 span{color:#3b82f6;background:linear-gradient(90deg,#3b82f6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#aab3cc;max-width:650px;margin:auto;line-height:1.6}
-.btns{margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn-blue{background:#3b82f6;padding:14px 24px;border-radius:999px;font-weight:800}
-.btn-dark{background:#161e35;border:1px solid #2a3555;padding:14px 24px;border-radius:999px;font-weight:800}
-.wrap{max-width:1100px;margin:auto;padding:20px 18px 60px}
-.section{margin-top:50px}.section h2{font-size:26px;margin-bottom:6px}.section small{color:#aab3cc}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:18px}
-.card{background:#101829;border:1px solid #1e2a4a;border-radius:18px;padding:20px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#3b82f6}
-.card b{font-size:17px}.card p{color:#aab3cc;font-size:14px;line-height:1.5;margin-top:8px}
-.search{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
-.search input{flex:1;min-width:220px;padding:13px 16px;border-radius:999px;border:1px solid #2a3555;background:#0a0f1e;color:#fff;outline:none}
-.chip{padding:9px 14px;border-radius:999px;border:1px solid #2a3555;background:#111a30;font-size:13px;cursor:pointer}.chip.active{background:#3b82f6;border-color:#3b82f6}
-.members{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:16px}
-.member{background:#101829;border:1px solid #1e2a4a;border-radius:18px;padding:18px;display:flex;gap:14px;align-items:center}
-.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#22d3ee);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;flex-shrink:0}
-.member small{color:#93c5fd}.member p{color:#aab3cc;font-size:13px}
-.terminal{background:#05070f;border:1px solid #1e2a4a;border-radius:18px;padding:18px;font-family:monospace;font-size:13px;line-height:1.8;color:#7ef0a0;margin-top:16px;overflow:auto}
-.cmd{background:#101829;border:1px solid #1e2a4a;border-radius:14px;padding:14px;display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-family:monospace;font-size:13px}
-.cmd button{background:#3b82f6;border:0;color:#fff;padding:7px 12px;border-radius:999px;cursor:pointer;font-weight:700}
-.footer{text-align:center;color:#667;padding:30px;font-size:13px}
-@media(max-width:760px){.grid,.members{grid-template-columns:1fr}.hero h1{font-size:34px}.links{display:none}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Takeshi Hub — o grupo observa, o bot anota</title>
+<meta name="description" content="Hub oficial do grupo e do bot Takeshi: membros, portfólios e comandos.">
+<meta name="theme-color" content="#0d0708">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,wght@0,500;1,600&family=Montserrat:wght@400;500;600;700&family=Special+Elite&family=Space+Grotesk:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="top"><div class="nav"><div class="logo">TAKESHI <span>HUB 💙</span></div><div class="links"><a href="#como">Como funciona</a><a href="#membros">Membros</a><a href="#bot">Bot</a><a href="#comandos">Comandos</a></div><a class="btn-green" href="https://chat.whatsapp.com/Kj0Zczv3wbm9ooS9uL9Ldt">Entrar no Grupo</a></div></div>
+<div id="load"><div class="eye big"><i></i></div><p>abrindo os olhos…</p></div>
 
-<div class="hero">
-<div class="badge">✦ GRUPO ATIVO • BOT ONLINE • 2026</div>
-<h1>O grupo observou,<br><span>o bot anotou.</span></h1>
-<p>Hub oficial do Takeshi. Veja quem manda, quem cria, quem joga e quem faz o grupo acontecer. Portfólio, ranking e comandos em um lugar só.</p>
-<div class="btns"><a class="btn-blue" href="https://chat.whatsapp.com/Kj0Zczv3wbm9ooS9uL9Ldt">🚀 Entrar no Grupo</a><a class="btn-dark" href="#membros">💙 Ver Membros</a></div>
+<header class="nav">
+  <a class="logo" href="#top">TAKESHI<b>HUB</b></a>
+  <nav><a href="#membros">Membros</a><a href="#bot">Bot</a><a href="#comandos">Comandos</a><a href="#/editor">Criar</a></nav>
+  <a class="btn sm" data-group target="_blank" rel="noopener">Entrar no grupo</a>
+</header>
+
+<main>
+<div id="home">
+  <section class="hero" id="top">
+    <div class="eyes" id="eyes" aria-hidden="true"></div>
+    <h1>O grupo observa.<br><span>O bot anota.</span></h1>
+    <p class="lead">Hub oficial do grupo de WhatsApp. Cada membro tem um portfólio vivo, atualizado direto pelo bot Takeshi: mande uma foto, escreva um comando e a página aparece aqui.</p>
+    <div class="cta"><a class="btn" data-group target="_blank" rel="noopener">Entrar no grupo</a><a class="btn ghost" href="#membros">Ver membros</a><a class="btn ghost" href="#/editor">Criar meu portfólio</a></div>
+    <div class="stats"><div><b id="nMem">0</b>portfólios</div><div><b id="nOn">0</b>online agora</div><div><b>30s</b>para o site sincronizar</div></div>
+  </section>
+
+  <section class="flow" id="como">
+    <div class="step"><i>Grupo</i><p>Você responde uma foto com <code>/portfolio Seu Nome</code></p></div>
+    <div class="step"><i>Termux</i><p>O Takeshi baixa a foto, monta o JSON e publica</p></div>
+    <div class="step"><i>Site</i><p>O Hub faz polling no JSON e mostra o card novo sozinho</p></div>
+  </section>
+
+  <section id="membros">
+    <div class="shead"><h2>Membros</h2><div class="tools"><input id="q" type="search" placeholder="Buscar (atalho: /)" aria-label="Buscar"><select id="sort" aria-label="Ordenar"><option value="new">Mais recentes</option><option value="az">A–Z</option></select><button class="btn ghost sm" id="rnd">Aleatório</button></div></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div><div class="feed" id="feed"></div>
+  </section>
+
+  <section id="bot">
+    <div class="shead"><h2>Takeshi, o bot</h2></div>
+    <div class="botwrap">
+      <div class="term" id="term" aria-label="Terminal simulado"><div class="tbar"><i></i><i></i><i></i><span>termux — takeshi-bot</span></div><pre id="tout"></pre></div>
+      <div class="sim">
+        <h3>Teste o comando</h3>
+        <p>Digite como no grupo. Só mostra um preview aqui, nada é salvo.</p>
+        <form id="simf"><input id="sim" value="/portfolio Seu Nome" aria-label="Comando"><button class="btn sm">Enviar</button></form>
+        <div class="chat" id="chat"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comandos">
+    <div class="shead"><h2>Comandos</h2><span class="hint">toque para copiar</span></div>
+    <div class="cmds" id="cmds"></div>
+  </section>
 </div>
 
-<div class="wrap">
-<div class="section" id="como"><h2>⚡ Como funciona</h2><small>3 passos e tu já tá dentro</small><div class="grid"><div class="card"><b>1. Entra no grupo</b><p>Clica no botão verde e entra no grupo oficial do Takeshi Hub.</p></div><div class="card"><b>2. Manda seu portfólio</b><p>Responda uma foto com <b>/portfolio Seu Nome | cargo=Dev</b></p></div><div class="card"><b>3. Aparece no Hub</b><p>Seu perfil aparece aqui com foto, cargo e link.</p></div></div></div>
+<div id="profile" hidden></div>
+</main>
 
-<div class="section" id="membros"><h2>👑 Membros</h2><small>Quem faz o Takeshi Hub acontecer</small>
-<div class="search"><input id="busca" placeholder="🔍 Buscar membro..." oninput="filtrar()"><button class="chip active" onclick="filtrarCat('todos',this)">Todos</button><button class="chip" onclick="filtrarCat('dono',this)">Donos</button><button class="chip" onclick="filtrarCat('adm',this)">Adms</button></div>
-<div class="members" id="lista">
-<div class="member" data-cat="dono"><div class="avatar">B</div><div><b>Belovinicius</b><br><small>👑 Dono • Founder</small><p> Criador do Takeshi Hub</p></div></div>
-<div class="member" data-cat="adm"><div class="avatar">J</div><div><b>Jyz</b><br><small>🛡️ Adm</small><p>Organização e suporte</p></div></div>
-<div class="member" data-cat="dono"><div class="avatar">T</div><div><b>Takeshi Bot</b><br><small>🤖 Bot</small><p>Anota tudo, não dorme nunca</p></div></div>
-</div>
-</div>
+<footer><span>Takeshi Hub</span><span>feito no Termux, servido em qualquer lugar</span></footer>
 
-<div class="section" id="bot"><h2>🤖 Terminal do Bot</h2><small>Simulação ao vivo</small><div class="terminal">$ takeshi --start<br>✅ Bot iniciado com sucesso!<br>✅ Conectado ao WhatsApp<br>💙 Takeshi Hub online — pronto pra anotar tudo.</div></div>
+<button id="gear" aria-label="Personalizar visual" aria-expanded="false">Visual</button>
+<aside id="studio" hidden>
+  <h4>Estúdio</h4>
+  <div class="sw" id="sw"></div>
+  <label>Cor de destaque <input type="color" id="acc" value="#ff1e1e"></label>
+  <div class="seg" id="lay"><button data-l="">Do membro</button><button data-l="banner">Banner</button><button data-l="bento">Bento</button></div>
+  <div class="seg" id="fxs"><button data-f="">Efeito do membro</button><button data-f="eyes">Olhos</button><button data-f="stars">Estrelas</button><button data-f="rain">Chuva</button><button data-f="none">Nenhum</button></div>
+  <label><input type="checkbox" id="gr" checked> Granulado</label>
+  <label><input type="checkbox" id="ey" checked> Efeitos animados</label>
+  <button class="btn ghost sm" id="rst">Restaurar</button>
+</aside>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
 
-<div class="section" id="comandos"><h2>⌨️ Comandos</h2><small>Toque para copiar</small>
-<div class="cmd"><span>/portfolio Seu Nome | cargo=Dev</span><button onclick="copiar(this)">Copiar</button></div>
-<div class="cmd"><span>/menu</span><button onclick="copiar(this)">Copiar</button></div>
-<div class="cmd"><span>/off</span><button onclick="copiar(this)">Copiar</button></div>
-<div class="cmd"><span>/on</span><button onclick="copiar(this)">Copiar</button></div>
-</div>
-</div>
-<div class="footer">© 2026 Takeshi Hub 💙 • Feito por belovinicius737-ops • <a href="https://chat.whatsapp.com/Kj0Zczv3wbm9ooS9uL9Ldt" style="color:#3b82f6">Entrar no grupo</a></div>
+<!-- SÓ CONFIGURAÇÕES, NÃO MEXEM NO OLHO -->
+<style>
+#btnConfig{position:fixed;bottom:20px;right:20px;z-index:99;background:#ff1e1e;color:#fff;border:0;padding:14px 18px;border-radius:999px;font-weight:800;cursor:pointer}
+#painelConfig{position:fixed;bottom:80px;right:20px;z-index:99;width:280px;background:#1a1a1a;border:1px solid #333;border-radius:18px;padding:18px;display:none;color:#fff}
+#painelConfig label{display:block;font-size:13px;color:#bbb;margin-top:12px}
+#painelConfig input[type="color"]{width:100%;height:40px;border:0;border-radius:10px;margin-top:6px}
+#painelConfig select{width:100%;padding:10px;border-radius:10px;background:#111;color:#fff;border:1px solid #333;margin-top:6px}
+#painelConfig button{width:100%;padding:11px;border:0;border-radius:12px;font-weight:800;margin-top:12px;cursor:pointer}
+</style>
 
-<script>
-function copiar(btn){let t=btn.parentElement.querySelector('span').innerText;navigator.clipboard.writeText(t);btn.innerText='Copiado!';setTimeout(()=>btn.innerText='Copiar',1500)}
-let catAtual='todos';
-function filtrarCat(c,el){catAtual=c;document.querySelectorAll('.chip').forEach(b=>b.classList.remove('active'));el.classList.add('active');filtrar()}
-function filtrar(){let q=document.getElementById('busca').value.toLowerCase();document.querySelectorAll('.member').forEach(m=>{let txt=m.innerText.toLowerCase();let okCat=catAtual==='todos'||m.dataset.cat===catAtual; m.style.display=(txt.includes(q)&&okCat)?'flex':'none'})}
-</script>
+<button id="btnConfig" onclick="document.getElementById('painelConfig').style.display=document.getElementById('painelConfig').style.display==='block'?'none':'block'">⚙️ Configurações</button>
+
+<div id="painelConfig">
+<h3 style="font-size:16px">⚙️ Configurações</h3>
+<label>🎨 Cor de destaque</label>
+<input type="color" id="corDestaque" value="#ff1e1e" oninput="localStorage.setItem('takeshi_cor',this.value);document.documentElement.style.setProperty('--acc',this.value)">
+<label>🌑 Tema</label>
+<select onchange="localStorage.setItem('takeshi_tema',this.value);alert('Tema '+this.value+' salvo! Recarrega pra ver.')">
+<option value="red">🔴 Vermelho</option>
+<option value="blue">🔵 Azul</option>
+<option value="green">🟢 Verde</option>
+<option value="purple">🟣 Roxo</option>
+</select>
+<label>📐 Layout dos membros</label>
+<select onchange="localStorage.setItem('takeshi_layout',this.value);alert('Layout salvo!')">
+<option value="grid">Grade</option>
+<option value="banner">Banner</option>
+<option value="bento">Bento</option>
+</select>
+<button style="background:#ff1e1e;color:#fff" onclick="alert('✅ Configurações salvas!');document.getElementById('painelConfig').style.display='none'">💾 Salvar</button>
+<button style="background:#333;color:#fff" onclick="localStorage.clear();location.reload()">↩️ Restaurar padrão</button>
+<button style="background:transparent;color:#999;border:1px solid #333" onclick="document.getElementById('painelConfig').style.display='none'">Fechar</button>
+</div>
+<!-- FIM SÓ CONFIGURAÇÕES -->
+
 </body>
 </html>
