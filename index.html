@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="red">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Takeshi Hub — o grupo observa, o bot anota</title>
+<meta name="description" content="Hub oficial do grupo e do bot Takeshi: membros, portfólios e comandos.">
+<meta name="theme-color" content="#0d0708">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,wght@0,500;1,600&family=Montserrat:wght@400;500;600;700&family=Special+Elite&family=Space+Grotesk:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load"><div class="eye big"><i></i></div><p>abrindo os olhos…</p></div>
+
+<header class="nav">
+  <a class="logo" href="#top">TAKESHI<b>HUB</b></a>
+  <nav><a href="#membros">Membros</a><a href="#bot">Bot</a><a href="#comandos">Comandos</a><a href="#/editor">Criar</a></nav>
+  <a class="btn sm" data-group target="_blank" rel="noopener">Entrar no grupo</a>
+</header>
+
+<main>
+<div id="home">
+  <section class="hero" id="top">
+    <div class="eyes" id="eyes" aria-hidden="true"></div>
+    <h1>O grupo observa.<br><span>O bot anota.</span></h1>
+    <p class="lead">Hub oficial do grupo de WhatsApp. Cada membro tem um portfólio vivo, atualizado direto pelo bot Takeshi: mande uma foto, escreva um comando e a página aparece aqui.</p>
+    <div class="cta"><a class="btn" data-group target="_blank" rel="noopener">Entrar no grupo</a><a class="btn ghost" href="#membros">Ver membros</a><a class="btn ghost" href="#/editor">Criar meu portfólio</a></div>
+    <div class="stats"><div><b id="nMem">0</b>portfólios</div><div><b id="nOn">0</b>online agora</div><div><b>30s</b>para o site sincronizar</div></div>
+  </section>
+
+  <section class="flow" id="como">
+    <div class="step"><i>Grupo</i><p>Você responde uma foto com <code>/portfolio Seu Nome</code></p></div>
+    <div class="step"><i>Termux</i><p>O Takeshi baixa a foto, monta o JSON e publica</p></div>
+    <div class="step"><i>Site</i><p>O Hub faz polling no JSON e mostra o card novo sozinho</p></div>
+  </section>
+
+  <section id="membros">
+    <div class="shead"><h2>Membros</h2><div class="tools"><input id="q" type="search" placeholder="Buscar (atalho: /)" aria-label="Buscar"><select id="sort" aria-label="Ordenar"><option value="new">Mais recentes</option><option value="az">A–Z</option></select><button class="btn ghost sm" id="rnd">Aleatório</button></div></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div><div class="feed" id="feed"></div>
+  </section>
+
+  <section id="bot">
+    <div class="shead"><h2>Takeshi, o bot</h2></div>
+    <div class="botwrap">
+      <div class="term" id="term" aria-label="Terminal simulado"><div class="tbar"><i></i><i></i><i></i><span>termux — takeshi-bot</span></div><pre id="tout"></pre></div>
+      <div class="sim">
+        <h3>Teste o comando</h3>
+        <p>Digite como no grupo. Só mostra um preview aqui, nada é salvo.</p>
+        <form id="simf"><input id="sim" value="/portfolio Seu Nome" aria-label="Comando"><button class="btn sm">Enviar</button></form>
+        <div class="chat" id="chat"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comandos">
+    <div class="shead"><h2>Comandos</h2><span class="hint">toque para copiar</span></div>
+    <div class="cmds" id="cmds"></div>
+  </section>
+</div>
+
+<div id="profile" hidden></div>
+</main>
+
+<footer><span>Takeshi Hub</span><span>feito no Termux, servido em qualquer lugar</span></footer>
+
+<button id="gear" aria-label="Personalizar visual" aria-expanded="false">Visual</button>
+<aside id="studio" hidden>
+  <h4>Estúdio</h4>
+  <div class="sw" id="sw"></div>
+  <label>Cor de destaque <input type="color" id="acc" value="#ff1e1e"></label>
+  <div class="seg" id="lay"><button data-l="">Do membro</button><button data-l="banner">Banner</button><button data-l="bento">Bento</button></div>
+  <div class="seg" id="fxs"><button data-f="">Efeito do membro</button><button data-f="eyes">Olhos</button><button data-f="stars">Estrelas</button><button data-f="rain">Chuva</button><button data-f="none">Nenhum</button></div>
+  <label><input type="checkbox" id="gr" checked> Granulado</label>
+  <label><input type="checkbox" id="ey" checked> Efeitos animados</label>
+  <button class="btn ghost sm" id="rst">Restaurar</button>
+</aside>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
