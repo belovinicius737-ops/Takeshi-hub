@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T20:16:25.198Z",
+  "updated": "2026-12-09T22:18:47.614Z",
   "members": [
+    {
+      "id": "bot-hades",
+      "name": "BOT Hades",
+      "owner": "30280307982554@lid",
+      "status": "online",
+      "tags": [],
+      "links": [],
+      "fields": {},
+      "sections": [],
+      "photo": "uploads/bot-hades.jpg?v=1796854727612",
+      "role": "Bot",
+      "bio": "Inteligência artificial super melhorada com memória de 4GB",
+      "updatedAt": "2026-12-09T22:18:47.612Z"
+    },
     {
       "id": "enzo",
       "name": "Enzo",
