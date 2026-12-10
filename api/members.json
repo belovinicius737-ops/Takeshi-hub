@@ -1,305 +1,178 @@
 {
-  "updated": "2026-12-10T07:23:46.454Z",
+  "versao": 15,
+  "site": {
+    "nome": "Os ++ de cg",
+    "slogan": "Onde o grupo vira lenda",
+    "sobre": "O hub oficial do nosso grupo. Os portfólios daqui são criados direto no WhatsApp, com o bot Takeshi.",
+    "link": "https://chat.whatsapp.com/KjOZczv3wbm9ooS9uL9Ldt",
+    "tema": "vinho",
+    "fundo": "mar"
+  },
+  "feed": [
+    "10/12/2026, 04:23:17 · Configuração atualizada pelo bot",
+    "10/12/2026, 18:24:55 · Configuração atualizada pelo bot",
+    "10/12/2026, 18:25:37 · Configuração atualizada pelo bot",
+    "10/12/2026, 18:43:04 · bOT hades: /portfolio",
+    "10/12/2026, 18:46:02 · Zica: /portfolio",
+    "10/12/2026, 18:46:03 · Zica: /portfolio",
+    "10/12/2026, 18:50:10 · yas: /portfolio",
+    "10/12/2026, 18:54:32 · Mikaely: /portfolio",
+    "10/12/2026, 18:57:05 · Hanna: /portfolio",
+    "10/12/2026, 18:58:30 · Zica: /bio",
+    "10/12/2026, 18:58:54 · Mikaely: /portfolio",
+    "10/12/2026, 19:03:14 · bOT hades: /bio",
+    "10/12/2026, 19:06:52 · bOT hades: /bio",
+    "10/12/2026, 19:11:07 · angel: /portfolio"
+  ],
   "members": [
     {
       "id": "bot-hades",
-      "name": "BOT Hades",
-      "owner": "30280307982554@lid",
-      "status": "online",
+      "nome": "bOT hades",
+      "cargo": "Membro",
+      "bio": "O robô que não dorme. Faz figurinha, anima o grupo e cuida do nosso site. 🤖",
+      "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "fields": {},
-      "sections": [],
-      "photo": "uploads/bot-hades.jpg?v=1796887426453",
-      "role": "Bot",
-      "bio": "Inteligência artificial super melhorada com memória de 4GB",
-      "updatedAt": "2026-12-10T07:23:46.453Z"
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/ada97b2a8911b54b.jpg",
+      "exemplo": false,
+      "historia": "",
+      "status": "online",
+      "adm": true,
+      "modelo": "vinho",
+      "fonte": "",
+      "fundo": "",
+      "cores": null,
+      "capa": "",
+      "fundoFoto": "",
+      "slots": {},
+      "legendas": [],
+      "ficha": {
+        "apelido": "",
+        "pronome": "",
+        "idade": "",
+        "aniversario": "",
+        "cidade": "",
+        "signo": "",
+        "desde": "",
+        "comida": "",
+        "filme": "",
+        "jogo": "",
+        "time": "",
+        "cor": "",
+        "frase": ""
+      },
+      "musicas": [],
+      "gosta": [],
+      "naoGosta": [],
+      "hobbies": [],
+      "amigos": [],
+      "tracos": [],
+      "conquistas": [],
+      "depoimentos": []
     },
     {
-      "id": "enzo",
-      "name": "Enzo",
-      "owner": "30280307982554@lid",
-      "status": "online",
+      "id": "zica",
+      "nome": "Zica",
+      "cargo": "Membro",
+      "bio": "Em terra moderna Taylor Swift é indústria musical",
+      "cor": "#ff2a2a",
+      "tags": [
+        "Gay",
+        "ativo"
+      ],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/bf3e957fb93914e4.jpg",
+      "exemplo": false,
+      "historia": "",
+      "status": "",
+      "adm": false,
+      "modelo": "vinho",
+      "fonte": "",
+      "fundo": "",
+      "cores": null,
+      "capa": "",
+      "fundoFoto": "",
+      "slots": {},
+      "legendas": [],
+      "ficha": {
+        "apelido": "Zica",
+        "pronome": "Ele/dele",
+        "idade": "18",
+        "aniversario": "",
+        "cidade": "Campina grande",
+        "signo": "",
+        "desde": "",
+        "comida": "",
+        "filme": "",
+        "jogo": "",
+        "time": "",
+        "cor": "",
+        "frase": ""
+      },
+      "musicas": [],
+      "gosta": [],
+      "naoGosta": [],
+      "hobbies": [],
+      "amigos": [],
+      "tracos": [],
+      "conquistas": [],
+      "depoimentos": []
+    },
+    {
+      "id": "yas",
+      "nome": "yas",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "fields": {},
-      "sections": [],
-      "photo": "uploads/enzo.jpg?v=1796847385197",
-      "role": "membro",
-      "bio": "gay porém Amando",
-      "updatedAt": "2026-12-09T20:16:25.198Z"
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/ee78c45f42a36e42.jpg",
+      "exemplo": false
     },
     {
-      "id": "exemplo-akira",
-      "name": "Akira (exemplo)",
-      "role": "UI/UX Designer",
-      "bio": "Redesenho sites que ninguém pediu.",
-      "about": "Comecei no gráfico, fui parar na web.\n\nHoje faço identidade visual, landing pages e interfaces para filmes, bots e comunidades.",
-      "hobbies": [
-        "🎬 Cinema",
-        "🎨 Ilustração",
-        "🎧 Trilhas sonoras"
-      ],
-      "status": "online",
-      "theme": "vinho",
-      "layout": "banner",
-      "fx": "stars",
-      "updatedAt": "2026-12-09T12:00:00Z",
-      "tags": [
-        "UI",
-        "UX",
-        "Web",
-        "Branding"
-      ],
-      "links": [
-        {
-          "label": "Instagram",
-          "url": "instagram.com/exemplo"
-        },
-        {
-          "label": "Telegram",
-          "url": "t.me/exemplo"
-        }
-      ],
-      "fields": {
-        "Cidade": "Qualquer lugar",
-        "Café": "Sem açúcar"
-      },
-      "sections": [
-        {
-          "type": "skills",
-          "title": "Skills",
-          "items": [
-            "Figma:92",
-            "HTML/CSS:80",
-            "Branding:75"
-          ]
-        },
-        {
-          "type": "timeline",
-          "title": "Trajetória",
-          "items": [
-            "2021::Gráfico::Cartazes e logos",
-            "2023::Web::Primeiros sites",
-            "2025::Freela::Rebrandings"
-          ]
-        },
-        {
-          "type": "projects",
-          "title": "Projetos",
-          "items": [
-            {
-              "title": "Rebranding Red Eyes",
-              "desc": "Manual de identidade completo."
-            },
-            {
-              "title": "Landing de filme",
-              "desc": "Contagem regressiva e elenco."
-            }
-          ]
-        }
-      ]
+      "id": "mikaely",
+      "nome": "Mikaely",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/55263d22e53817c4.jpg",
+      "exemplo": false
     },
     {
-      "id": "exemplo-tenshi",
-      "name": "Tenshi (exemplo)",
-      "role": "Dev de bots",
-      "bio": "Faço bots, bots destroem meu sono.",
-      "about": "Ideias não pedem permissão. Elas chegam sem avisar, meio prontas, e só vão embora quando eu escrevo.",
-      "hobbies": [
-        "🌙 Madrugada",
-        "🏎️ Corrida",
-        "📚 Fanfic"
-      ],
-      "status": "offline",
-      "theme": "noir",
-      "layout": "bento",
-      "fx": "rain",
-      "tags": [
-        "Node",
-        "Termux",
-        "Baileys"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "github.com/exemplo"
-        }
-      ],
-      "fields": {
-        "Stack": "Node.js",
-        "Horário": "Madrugada"
-      },
-      "sections": [
-        {
-          "type": "facts",
-          "title": "Em números",
-          "items": [
-            "Bots:22",
-            "Seguidores:1266",
-            "Cafés:∞"
-          ]
-        },
-        {
-          "type": "list",
-          "title": "Em andamento",
-          "items": [
-            "Cassino v3",
-            "Sistema de alma",
-            "Hub do grupo"
-          ]
-        },
-        {
-          "type": "faq",
-          "title": "FAQ",
-          "items": [
-            "Faz bot sob encomenda?::Depende da ideia.",
-            "Dorme?::Raramente."
-          ]
-        }
-      ]
+      "id": "hanna",
+      "nome": "Hanna",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/07e9e20df6f17928.jpg",
+      "exemplo": false
     },
     {
-      "id": "exemplo-olho",
-      "name": "Red Eyes (exemplo)",
-      "role": "Artista visual",
-      "bio": "Arte para as mentes inquietas.",
-      "about": "Identidade inspirada em emoções intensas, observação constante e o caos interno convertido em arte.",
-      "hobbies": [
-        "👁️ Olhos",
-        "⭐ Estrelas",
-        "🖤 Preto e vermelho"
-      ],
-      "status": "online",
-      "theme": "red",
-      "layout": "poster",
-      "fx": "eyes",
-      "tags": [
-        "Arte",
-        "Identidade",
-        "Poster"
-      ],
-      "links": [
-        {
-          "label": "Behance",
-          "url": "behance.net/exemplo"
-        }
-      ],
-      "fields": {
-        "Fontes": "Anton + Special Elite",
-        "Paleta": "#FF1E1E #8B0000"
-      },
-      "sections": [
-        {
-          "type": "favorites",
-          "title": "Personalidade",
-          "items": [
-            "Tom:Misteriosa",
-            "Alma:Rebelde",
-            "Modo:Experimental"
-          ]
-        },
-        {
-          "type": "quote",
-          "text": "O caos também observa."
-        }
-      ]
-    },
-    {
-      "id": "exemplo-kernel",
-      "name": "Kernel (exemplo)",
-      "role": "Hacker de fim de semana",
-      "bio": "sudo make coffee",
-      "about": "Gosto de terminal, de scripts pequenos e de automatizar o que me irrita.",
-      "hobbies": [
-        "⌨️ Terminal",
-        "🕹️ Retro",
-        "🔧 Eletrônica"
-      ],
-      "status": "online",
-      "theme": "neon",
-      "layout": "terminal",
-      "fx": "stars",
-      "tags": [
-        "Linux",
-        "Shell",
-        "Automação"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "github.com/exemplo"
-        }
-      ],
-      "fields": {
-        "Distro": "Arch, claro"
-      },
-      "sections": [
-        {
-          "type": "skills",
-          "title": "stack/",
-          "items": [
-            "Bash:90",
-            "Node:75",
-            "Python:70"
-          ]
-        },
-        {
-          "type": "timeline",
-          "title": "log/",
-          "items": [
-            "2022::Primeiro bot::Termux no celular velho",
-            "2026::Hub::Portfólios via WhatsApp"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "exemplo-luna",
-      "name": "Luna (exemplo)",
-      "role": "Fotógrafa",
-      "bio": "Luz, sombra e um pouco de sorte.",
-      "about": "Fotografo gente, rua e céu.\n\nAceito trabalhos de retrato e eventos pequenos.",
-      "hobbies": [
-        "📷 Fotografia",
-        "🌌 Astronomia",
-        "☕ Café"
-      ],
-      "status": "ausente",
-      "theme": "ouro",
-      "layout": "story",
-      "fx": "none",
-      "tags": [
-        "Foto",
-        "Retrato"
-      ],
-      "links": [
-        {
-          "label": "Instagram",
-          "url": "instagram.com/exemplo"
-        },
-        {
-          "label": "WhatsApp",
-          "url": "wa.me/5500000000000"
-        }
-      ],
-      "sections": [
-        {
-          "type": "facts",
-          "title": "Em números",
-          "items": [
-            "Ensaios:120",
-            "Países:3"
-          ]
-        },
-        {
-          "type": "faq",
-          "title": "Perguntas",
-          "items": [
-            "Qual câmera?::Uma mirrorless velha e fiel."
-          ]
-        }
-      ]
+      "id": "angel",
+      "nome": "angel",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/18372e57d92608ed.jpg",
+      "exemplo": false
     }
   ]
 }
